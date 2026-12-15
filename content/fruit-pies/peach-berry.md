@@ -4,7 +4,7 @@ description: ""
 shortDescription: null
 ingredients: raspberry, blackberry & blueberry
 price: "30"
-sold_out: false
+sold_out: true
 draft: false
 priceBefore: ""
 type: fruit
