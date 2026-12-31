@@ -71,21 +71,15 @@ banner:
     videoURL: https://www.youtube.com/embed/wf4F2-9UXUo
 seasonal:
   enable: true
-  title: "Happy Holidays"
+  title: "Welcome winter"
   content: ""
-  event: xmas
+  event: winter
   possible: newyear, valentine, patrick, spring, easter, summer, fall, thxgiving,
     xmas, winter
 special_event:
   enable: true
   content: >
-    ### I’m taking any and all pie orders with a 24 hour notice.
-    
-    ### Please place Orders for Christmas Eve by 12/18 
-
-    ### I will be delivering to Holy Cross Hospital in SLC @ 1050 east S Temple at 3pm
-    
-    ### Please place New Year’s orders by 12/28
+    ### Pie in the sky will be closed from January 1st until January 11th.
 
   image: images/produces.jpg
   imageAlt: Fresh pie ingredients
